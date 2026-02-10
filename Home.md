@@ -1,6 +1,6 @@
 
-Noms des auteurs :  ....................................
-Date de réalisation : ....................................
+Noms des auteurs :  DESBEEK Lucas
+Date de réalisation : 10/02/2026
 
 
 ## 1. Premier container
@@ -8,6 +8,8 @@ Date de réalisation : ....................................
 ### 1.1. Hello World 
 
 Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
+
+--> le docker va rechercher hello word qu'il ne va pas trouver donc il va essayer d'aller voir dans une library et il va finalement le trouver
 
 ### 1.2.  Observer un container
 
